@@ -35,7 +35,7 @@ python generer_qrcodes.py
 
 ### 3. Récupérer les fichiers
 
-Les QR codes générés sont sauvegardés dans le dossier `GENERE/` au format SVG.
+Les QR codes générés sont sauvegardés dans le dossier `SVG/` au format SVG.
 
 Chaque fichier est nommé : `qrcode_XXX_[code].svg` où :
 - `XXX` est le numéro séquentiel
@@ -57,7 +57,7 @@ QR_CODE/
 ├── liste_codes.txt      # Liste des codes à encoder
 ├── requirements.txt     # Dépendances Python
 ├── README.md           # Ce fichier
-└── GENERE/             # Dossier contenant les QR codes générés
+└── SVG/                # Dossier contenant les QR codes générés
     ├── qrcode_001_ABC123.svg
     ├── qrcode_002_DEF456.svg
     └── ...

@@ -44,8 +44,8 @@ def lire_liste_codes(fichier_liste):
     return codes
 
 def main():
-    # Vérifier que le dossier GENERE existe
-    dossier_output = "GENERE"
+    # Vérifier que le dossier SVG existe
+    dossier_output = "SVG"
     if not os.path.exists(dossier_output):
         os.makedirs(dossier_output)
         print(f"✓ Dossier '{dossier_output}' créé")
