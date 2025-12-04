@@ -2,8 +2,4 @@
 # Un code par ligne
 # Les lignes commençant par # sont ignorées
 
-ABC123
-DEF456
-GHI789
-XYZ999
-TEST2024
+E999999
